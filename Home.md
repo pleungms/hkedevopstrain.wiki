@@ -28,7 +28,7 @@ apiVersion: v1
 clusters:
 - cluster:
     insecure-skip-tls-verify: true
-    server: https://localhost:6445
+    server: https://40.114.219.204:6445
   name: docker-for-desktop-cluster
 contexts:
 - context:
